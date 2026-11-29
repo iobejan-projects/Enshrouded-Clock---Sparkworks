@@ -1,6 +1,6 @@
 # Enshrouded-Clock---Sparkworks
 
-Building Clock in Enshrouded – A Sparkworks Project
+Building a Clock in Enshrouded – A Sparkworks Project
 
 ### 1. Planning the clock
 
