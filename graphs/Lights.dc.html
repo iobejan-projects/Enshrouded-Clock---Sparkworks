@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Watch lines, 12 light groups</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1600px; height: 1120px; overflow: hidden; background: #15161f; color: #ffffff; font-family: Inter, sans-serif; font-size: 15px; line-height: 20px">
+<div style="position: absolute; left: 16px; top: 16px; width: 1568px; height: 1088px; box-sizing: border-box; border: 4px solid #c9a0ff; border-radius: 20px"></div>
+<div style="position: absolute; left: 44px; top: 36px; font-size: 34px; line-height: 42px; font-weight: 700; color: #c9a0ff">WATCH LINES</div>
+<div style="position: absolute; left: 44px; top: 86px; width: 1500px; color: #b9bbd0">Each line has 5 lights. The hour (Signals 21 to 32) lights positions 1 and 2. The minute (Signals 1 to 12) lights all 5 positions.</div>
+<div style="position: absolute; left: 44px; top: 130px; width: 1512px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 24px">
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="12">
+<div style="position: relative; height: 296px; background: #1e2030; border-radius: 12px">
+<div style="position: absolute; left: 16px; top: 12px; font-size: 18px; font-weight: 700">Line {{ g.n }}</div>
+<svg aria-hidden="true" width="360" height="296" viewBox="0 0 360 296" style="position: absolute; left: 0px; top: 0px; fill: none; stroke: #d8d8e6; stroke-width: 2">
+<path d="M 156 64 L 188 64 M 86 200 L 86 104 L 188 104 M 232 64 L 264 64 M 232 104 L 264 104 M 156 216 L 210 216 M 210 176 L 210 256 M 210 176 L 264 176 M 210 216 L 264 216 M 210 256 L 264 256"></path>
+<path d="M188 64 l-8 -4 v8 z M188 104 l-8 -4 v8 z M264 64 l-8 -4 v8 z M264 104 l-8 -4 v8 z M264 176 l-8 -4 v8 z M264 216 l-8 -4 v8 z M264 256 l-8 -4 v8 z" style="fill: #d8d8e6; stroke: none"></path>
+</svg>
+<div style="position: absolute; left: 16px; top: 48px; width: 140px; height: 32px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #7448b8; border: 2px solid #ff9f5a; border-radius: 6px">Use Signal {{ g.h }}</div>
+<div style="position: absolute; left: 16px; top: 200px; width: 140px; height: 32px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #7448b8; border: 2px solid #3ec6c0; border-radius: 6px">Use Signal {{ g.n }}</div>
+<div style="position: absolute; left: 188px; top: 48px; width: 44px; height: 72px; display: flex; align-items: center; justify-content: center; background: #3560c0; border-radius: 6px; font-weight: 700">OR</div>
+<div style="position: absolute; left: 264px; top: 48px; width: 80px; height: 32px; display: flex; align-items: center; justify-content: center; background: #9b4a25; border-radius: 6px">L-{{ g.n }}-1</div>
+<div style="position: absolute; left: 264px; top: 88px; width: 80px; height: 32px; display: flex; align-items: center; justify-content: center; background: #9b4a25; border-radius: 6px">L-{{ g.n }}-2</div>
+<div style="position: absolute; left: 264px; top: 160px; width: 80px; height: 32px; display: flex; align-items: center; justify-content: center; background: #9b4a25; border-radius: 6px">L-{{ g.n }}-3</div>
+<div style="position: absolute; left: 264px; top: 200px; width: 80px; height: 32px; display: flex; align-items: center; justify-content: center; background: #9b4a25; border-radius: 6px">L-{{ g.n }}-4</div>
+<div style="position: absolute; left: 264px; top: 240px; width: 80px; height: 32px; display: flex; align-items: center; justify-content: center; background: #9b4a25; border-radius: 6px">L-{{ g.n }}-5</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":1120}}'>
+class Component extends DCLogic {
+renderVals() {
+const groups = [];
+for (let n = 1; n <= 12; n++) groups.push({ n: n, h: 20 + n });
+return { groups: groups };
+}
+}
+</script>
+</body>
+</html>
