@@ -73,7 +73,7 @@ The counter uses the following sequence:
 
 I chose to start at 0001 rather than 0000, making the twelve clock positions easier to associate with their respective binary states.
 
-https://youtu.be/RnoZpjMxqM0
+https://github.com/user-attachments/assets/05d8ff53-6650-4a41-a0c3-c5551872d7eb
 
 ### 3. Building the counters
 
