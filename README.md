@@ -119,3 +119,5 @@ I wanted the decoration to complement the mechanism rather than overwhelm it.
 ![Night, Morning, Day](media/enshrouded_clock_night_morning_day.png)
 
 ## The finished result
+https://github.com/user-attachments/assets/2ca79137-d9ca-4805-b146-e8b7bc89b804
+
